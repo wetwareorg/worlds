@@ -1,3 +1,7 @@
+> **DEPRECATED & ARCHIVED.** This repository is deprecated as part of the wetware stack convergence onto the 7-repo **Reactor Networking Protocol** (`P == NP`, HOTL): [`catalog`](https://github.com/wetwareorg/catalog) · [`web`](https://github.com/wetwareorg/web) · [`helix`](https://github.com/wetwareorg/helix) · [`janeway`](https://github.com/wetwareorg/janeway) · [`popper`](https://github.com/wetwareorg/popper) · [`procedure`](https://github.com/wetwareorg/procedure) · [`research`](https://github.com/wetwareorg/research).
+>
+> Archived prototype; core protocol lives in [`wetwareorg/research`](https://github.com/wetwareorg/research) and [`wetwareorg/helix`](https://github.com/wetwareorg/helix).
+
 # worlds
 
 World-building for the biotechnology club. **Proof of Life** is the wetware storyline scroll: the life of one chromosome told as a branching story, one page per gamestate, one three.js minigame per page.
