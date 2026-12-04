@@ -23,7 +23,7 @@ Scroll down. Each gamestate you reach becomes a new section below the last one, 
 
 The side panel shows the map of the story, your bits and moves, the steering script written from your moves, and the trace root.
 
-The story follows the stack in [`web/docs/organize-stack.md`](https://github.com/wetware-hq/web/blob/main/docs/organize-stack.md): image → web → sequence → oligo pool → read-back → loop → build plan (tesseract) → coin (bases) → wiki page (helix) → research (popper) or forum (agora) → print (med3).
+The story follows the stack in [`web/docs/organize-stack.md`](https://github.com/wetwareorg/web/blob/main/docs/organize-stack.md): image → web → sequence → oligo pool → read-back → loop → build plan (tesseract) → coin (bases) → wiki page (helix) → research (popper) or forum (agora) → print (med3).
 
 ## How it is built
 
@@ -66,7 +66,7 @@ end
 
 ### The narrator and the trace
 
-These follow tulip's rules ([`tulip/docs/follow-agent-contract.md`](https://github.com/wetware-hq/tulip/blob/main/docs/follow-agent-contract.md)):
+These follow tulip's rules ([`tulip/docs/follow-agent-contract.md`](https://github.com/wetwareorg/tulip/blob/main/docs/follow-agent-contract.md)):
 
 - **The Reader chooses; the engine never does.** A gamestate only moves on through a `choice` (the Reader) or a `reflex` (a steering script the Reader handed over). The `heading` event that hands over the script is where its bits are paid. Each reflex costs 0 bits.
 - **Bits count distinct outcomes.** A fork whose ways lead to different places is worth 1 bit. The read-back's two ways both lead to the loop, so that fork is worth 0 bits, and the narrator says so.
